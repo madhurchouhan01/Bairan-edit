@@ -1,0 +1,19 @@
+# Core
+numpy
+opencv-python
+moviepy
+
+# Deep Learning
+torch
+torchvision
+
+# Segmentation (SAM2)
+git+https://github.com/facebookresearch/sam2.git
+
+# Detection (YOLOv8)
+ultralytics
+
+# Optional (better performance / compatibility)
+tqdm
+Pillow
+scipy
