@@ -6,18 +6,6 @@ Recreate cinematic “Viral Instagram Bairan Edit” effects using **SAM2 (Segme
 
 ---
 
-## 🚀 Demo
-
-🎥 *Add your output video / GIF here*
-
-```
-
-![demo](assets/demo.gif)
-
-```
-
----
-
 ## 🧠 Concept
 
 This project replicates a popular cinematic effect:
